@@ -342,6 +342,8 @@ def version():
     """
     from src import __version__
 
+import utils.transport
+import utils.session
     console.print(f"\n[bold cyan]Website Scraper Pro v{__version__}[/bold cyan]")
     console.print(f"[dim]Python {sys.version.split()[0]}[/dim]\n")
 
