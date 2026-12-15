@@ -21,8 +21,8 @@
     "vite": "^5.0.11"
   },
   "scripts": {
-    "dev": "node initiate && vite",
-    "build": "node initiate && vite build",
+    "dev": "vite",
+    "build": "vite build",
     "preview": "vite preview"
   }
 }
