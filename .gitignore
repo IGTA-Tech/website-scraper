@@ -64,5 +64,5 @@ node_modules
 branch_structure.json
 
 # env files (restored after malware cleanup)
-.env
 .env*.local
+config.bat
